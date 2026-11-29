@@ -1,4 +1,5 @@
-﻿using Sitecore.Analytics;
+﻿using Microsoft.Extensions.DependencyInjection;
+using Sitecore.Analytics;
 using Sitecore.Analytics.Core;
 using Sitecore.Analytics.XConnect.Facets;
 using Sitecore.CES.DeviceDetection;
@@ -121,7 +122,8 @@ namespace Sitecore.SharedSource.XConnectHelper.Impl
 
                     data.Device = deviceData.DeviceModelName;
                     data.Browser = deviceData.Browser;
-                };
+                }
+                ;
 
                 return data;
             }
